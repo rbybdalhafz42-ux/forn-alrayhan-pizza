@@ -1,0 +1,849 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>فرن الريحان | بيتزا الفرن الحجري الإيطالية الأصيلة</title>
+    <meta
+      name="description"
+      content="اطلب أشهى بيتزا مخبوزة في الفرن الحجري من فرن الريحان. عجينة مخمرة 48 ساعة، مكونات طازجة، تخصيص كامل للبيتزا، وتوصيل ساخن حتى بابك."
+    />
+
+    <!-- Google Fonts: Cairo للعناوين والأرقام، وTajawal للنصوص الواضحة -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cairo:wght@600;700;800&family=Tajawal:wght@400;500;700&display=swap"
+      rel="stylesheet"
+    />
+
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <!-- رابط تخطي للوصول السريع بلوحة المفاتيح -->
+    <a class="skip-link" href="#main-content">تخطي إلى المحتوى الرئيسي</a>
+
+    <!-- ==================== الهيدر والتنقل ==================== -->
+    <header class="site-header" id="site-header">
+      <div class="container header-inner">
+        <a
+          href="#hero"
+          class="brand"
+          aria-label="فرن الريحان - الصفحة الرئيسية"
+        >
+          <span class="brand-mark" aria-hidden="true">
+            <!-- شعار مخصص يجمع بين قوس الفرن الحجري وورقة الريحان -->
+            <svg viewBox="0 0 40 40" width="38" height="38" fill="none">
+              <rect width="40" height="40" rx="10" fill="#D92B2B" />
+              <path
+                d="M9 28C9 19.7 13.9 13 20 13C26.1 13 31 19.7 31 28H9Z"
+                fill="#FFFDF9"
+              />
+              <path
+                d="M15 28C15 23.2 17.2 19.5 20 19.5C22.8 19.5 25 23.2 25 28H15Z"
+                fill="#D92B2B"
+              />
+              <path
+                d="M20 8.5C22.2 8.5 24 10.3 24 12.5C24 14.7 21.8 16.5 20 16.5C18.2 16.5 16 14.7 16 12.5C16 10.3 17.8 8.5 20 8.5Z"
+                fill="#2E7D32"
+              />
+              <path
+                d="M20 10V15.5"
+                stroke="#FFFDF9"
+                stroke-width="1.4"
+                stroke-linecap="round"
+              />
+            </svg>
+          </span>
+          <span class="brand-text">
+            <span class="brand-name">فرن الريحان</span>
+            <span class="brand-tagline">بيتزا الفرن الحجري</span>
+          </span>
+        </a>
+
+        <nav class="main-nav" aria-label="التنقل الرئيسي">
+          <a href="#hero" class="nav-link">الرئيسية</a>
+          <a href="#menu" class="nav-link">المنيو</a>
+          <a href="#combos" class="nav-link">العروض</a>
+          <a href="#branches" class="nav-link">فروعنا</a>
+        </nav>
+
+        <div class="header-actions">
+          <button
+            type="button"
+            class="cart-trigger"
+            id="open-cart-btn"
+            aria-label="فتح سلة المشتريات"
+          >
+            <span class="cart-trigger-icon" aria-hidden="true">
+              <svg
+                viewBox="0 0 24 24"
+                width="20"
+                height="20"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2"
+              >
+                <path d="M6 7h12l-1 13H7L6 7z" />
+                <path d="M9 7V5a3 3 0 0 1 6 0v2" />
+              </svg>
+            </span>
+            <span class="cart-trigger-label">السلة</span>
+            <span class="cart-badge" id="header-cart-count">0</span>
+            <span class="cart-trigger-total" id="header-cart-total">0 ج.م</span>
+          </button>
+
+          <button
+            type="button"
+            class="mobile-nav-toggle"
+            id="mobile-nav-toggle"
+            aria-expanded="false"
+            aria-controls="mobile-nav"
+            aria-label="فتح قائمة التنقل"
+          >
+            <svg
+              viewBox="0 0 24 24"
+              width="24"
+              height="24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2"
+            >
+              <path d="M4 7h16M4 12h16M4 17h16" stroke-linecap="round" />
+            </svg>
+          </button>
+        </div>
+      </div>
+
+      <!-- قائمة الموبايل المنسدلة -->
+      <nav
+        class="mobile-nav"
+        id="mobile-nav"
+        aria-label="قائمة الموبايل"
+        hidden
+      >
+        <a href="#hero" class="mobile-nav-link">الرئيسية</a>
+        <a href="#menu" class="mobile-nav-link">المنيو</a>
+        <a href="#combos" class="mobile-nav-link">العروض والوجبات العائلية</a>
+        <a href="#branches" class="mobile-nav-link">فروعنا ومواعيد العمل</a>
+      </nav>
+    </header>
+
+    <main id="main-content">
+      <!-- ==================== 1. القسم الترحيبي والفرن الحجري ==================== -->
+      <section class="hero-section" id="hero">
+        <div class="container hero-grid">
+          <div class="hero-content">
+            <div class="oven-badge">
+              <span class="oven-dot" aria-hidden="true"></span>
+              <span>خبزٌ حيّ على حجر النار بدرجة 450 مئوية</span>
+            </div>
+
+            <h1 class="hero-title">
+              بيتزا الفرن الحجري على أصولها، من العجين الطازج حتى بابك
+            </h1>
+
+            <p class="hero-lead">
+              في فرن الريحان نُخمّر عجينتنا الإيطالية ببطء لمدة 48 ساعة لتصبح
+              خفيفة ومقرمشة، ثم نخبزها مع صلصة الطماطم المهروسة وأجبان
+              الموزاريلا الطازجة وأوراق الريحان العطرة.
+            </p>
+
+            <div class="hero-actions">
+              <a href="#menu" class="btn btn-primary btn-lg"
+                >اطلب من المنيو الآن</a
+              >
+              <a href="#combos" class="btn btn-outline btn-lg"
+                >استكشف العروض العائلية</a
+              >
+            </div>
+
+            <ul class="hero-pillars" aria-label="مميزات فرن الريحان">
+              <li class="pillar-item">
+                <span aria-hidden="true">
+                  <svg
+                    viewBox="0 0 24 24"
+                    width="20"
+                    height="20"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="2"
+                  >
+                    <circle cx="12" cy="12" r="9" />
+                    <path d="M12 7v5l3 2" stroke-linecap="round" />
+                  </svg>
+                </span>
+                <div>
+                  <strong>تخمير طبيعي 48 ساعة</strong>
+                  <span>عجينة هشة وسهلة الهضم</span>
+                </div>
+              </li>
+              <li class="pillar-item">
+                <span aria-hidden="true">
+                  <svg
+                    viewBox="0 0 24 24"
+                    width="20"
+                    height="20"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="2"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                  >
+                    <path
+                      d="M8.5 14.5A2.5 2.5 0 0 0 11 12c0-1.38-.5-2-1-3-1.072-2.143-.224-4.054 2-6 .5 2.5 2 4.9 4 6.5 2 1.6 3 3.5 3 5.5a7 7 0 1 1-14 0c0-1.153.433-2.294 1-3a2.5 2.5 0 0 0 2.5 2.5z"
+                    />
+                  </svg>
+                </span>
+                <div>
+                  <strong>خبز حطب خلال 90 ثانية</strong>
+                  <span>أطراف محمّرة ونكهة مدخّنة</span>
+                </div>
+              </li>
+              <li class="pillar-item">
+                <span aria-hidden="true">
+                  <svg
+                    viewBox="0 0 24 24"
+                    width="20"
+                    height="20"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="2"
+                  >
+                    <path d="M3 12h13l3 4v3H3v-7z" />
+                    <circle cx="7.5" cy="19.5" r="1.5" />
+                    <circle cx="16.5" cy="19.5" r="1.5" />
+                  </svg>
+                </span>
+                <div>
+                  <strong>توصيل ساخن 35 دقيقة</strong>
+                  <span>علب حرارية تحفظ القرمشة</span>
+                </div>
+              </li>
+            </ul>
+          </div>
+
+          <div class="hero-visual">
+            <div class="hero-image-frame">
+              <img
+                src="assets/hero-pizza.jpg"
+                alt="بيتزا مارجريتا طازجة خارجة من الفرن الحجري على لوح خشبي مع أوراق الريحان"
+                class="hero-img"
+              />
+              <div class="oven-seal" aria-hidden="true">
+                <span>مخبوزة</span>
+                <strong>عند الطلب</strong>
+              </div>
+            </div>
+
+            <div class="hero-quick-card">
+              <div class="quick-card-info">
+                <span class="quick-card-tag">الأكثر طلباً اليوم</span>
+                <strong>مارجريتا نابولي الكلاسيكية</strong>
+                <span>طماطم سان مارزانو، موزاريلا طازجة، ريحان</span>
+              </div>
+              <div class="quick-card-action">
+                <span class="quick-card-price">تبدأ من 220 ج.م</span>
+                <button
+                  type="button"
+                  class="btn btn-secondary btn-sm"
+                  data-quick-pizza="margherita"
+                >
+                  خصّصها الآن
+                </button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ==================== 2. المنيو بالتصنيفات ==================== -->
+      <section class="menu-section" id="menu">
+        <div class="container">
+          <div class="section-header">
+            <div>
+              <h2 class="section-title">منيو فرن الريحان</h2>
+              <p class="section-subtitle">
+                اختر بيتزتك المفضلة لتخصيص الحجم ونوع العجينة والإضافات، أو أضف
+                المقبلات والحلويات مباشرة إلى سلتك.
+              </p>
+            </div>
+            <span class="menu-count-label" id="menu-count-label"
+              >عرض 12 صنفاً</span
+            >
+          </div>
+
+          <!-- فلاتر التصنيفات -->
+          <div class="menu-filters" role="tablist" aria-label="تصنيفات المنيو">
+            <button
+              type="button"
+              class="filter-btn is-active"
+              data-category="all"
+              role="tab"
+              aria-selected="true"
+            >
+              الكل
+            </button>
+            <button
+              type="button"
+              class="filter-btn"
+              data-category="classic"
+              role="tab"
+              aria-selected="false"
+            >
+              بيتزا كلاسيكية
+            </button>
+            <button
+              type="button"
+              class="filter-btn"
+              data-category="specialty"
+              role="tab"
+              aria-selected="false"
+            >
+              بيتزا مميزة
+            </button>
+            <button
+              type="button"
+              class="filter-btn"
+              data-category="sides"
+              role="tab"
+              aria-selected="false"
+            >
+              مقبلات ومشروبات
+            </button>
+            <button
+              type="button"
+              class="filter-btn"
+              data-category="desserts"
+              role="tab"
+              aria-selected="false"
+            >
+              حلويات
+            </button>
+          </div>
+
+          <!-- شبكة أصناف المنيو -->
+          <div class="menu-grid" id="menu-grid">
+            <!-- يتم تعبئتها ديناميكياً عبر app.js -->
+          </div>
+        </div>
+      </section>
+
+      <!-- ==================== 3. العروض والـ Combos ==================== -->
+      <section class="combos-section" id="combos">
+        <div class="container">
+          <div class="section-header">
+            <div>
+              <h2 class="section-title">العروض والوجبات العائلية</h2>
+              <p class="section-subtitle">
+                باقات متكاملة للّمة والسهرات تُخبز ساخنة مع المقبلات والمشروبات
+                بتوفير حقيقي.
+              </p>
+            </div>
+          </div>
+
+          <div class="combos-grid" id="combos-grid">
+            <!-- يتم تعبئتها ديناميكياً عبر app.js -->
+          </div>
+        </div>
+      </section>
+
+      <!-- ==================== 4. فروعنا ومواعيد العمل ==================== -->
+      <section class="branches-section" id="branches">
+        <div class="container">
+          <div class="section-header">
+            <div>
+              <h2 class="section-title">فروعنا ومواعيد العمل</h2>
+              <p class="section-subtitle">
+                أفراننا الحجرية مشتعلة يومياً لاستقبالكم في الصالة أو لتجهيز
+                طلبات الاستلام والتوصيل السريع.
+              </p>
+            </div>
+          </div>
+
+          <div class="branches-grid" id="branches-grid">
+            <!-- يتم تعبئتها ديناميكياً عبر app.js -->
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- ==================== الفوتر ==================== -->
+    <footer class="site-footer">
+      <div class="container footer-grid">
+        <div class="footer-brand">
+          <div class="brand">
+            <span class="brand-mark" aria-hidden="true">
+              <svg viewBox="0 0 40 40" width="34" height="34" fill="none">
+                <rect width="40" height="40" rx="10" fill="#D92B2B" />
+                <path
+                  d="M9 28C9 19.7 13.9 13 20 13C26.1 13 31 19.7 31 28H9Z"
+                  fill="#FFFDF9"
+                />
+                <path
+                  d="M15 28C15 23.2 17.2 19.5 20 19.5C22.8 19.5 25 23.2 25 28H15Z"
+                  fill="#D92B2B"
+                />
+                <path
+                  d="M20 8.5C22.2 8.5 24 10.3 24 12.5C24 14.7 21.8 16.5 20 16.5C18.2 16.5 16 14.7 16 12.5C16 10.3 17.8 8.5 20 8.5Z"
+                  fill="#2E7D32"
+                />
+              </svg>
+            </span>
+            <span class="brand-text">
+              <span class="brand-name footer-brand-name">فرن الريحان</span>
+              <span class="brand-tagline footer-brand-tagline"
+                >طعم الفرن الحجري الأصيل</span
+              >
+            </span>
+          </div>
+          <p class="footer-desc">
+            نؤمن بأن البيتزا الرائعة تبدأ بدقيق فاخر، وتخمير صبور، ونار حجرية
+            صادقة، وريحان يُقطف طازجاً كل صباح.
+          </p>
+        </div>
+
+        <div class="footer-col">
+          <h3 class="footer-heading">روابط سريعة</h3>
+          <ul class="footer-links">
+            <li><a href="#menu">قائمة البيتزا والمنيو</a></li>
+            <li><a href="#combos">العروض والوجبات العائلية</a></li>
+            <li><a href="#branches">مواقع الفروع</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h3 class="footer-heading">خدمة العملاء والطلبات</h3>
+          <ul class="footer-links">
+            <li>الخط الساخن: <a href="tel:19482" dir="ltr">19482</a></li>
+            <li>
+              البريد:
+              <a href="mailto:orders@fornalrayhan.eg">orders@fornalrayhan.eg</a>
+            </li>
+            <li>ساعات التوصيل: يومياً 12:00 ظهراً – 2:00 صباحاً</li>
+            <li>توصيل مجاني للطلبات فوق 600 ج.م</li>
+          </ul>
+        </div>
+      </div>
+      <div class="container footer-bottom">
+        <p>
+          © <span id="current-year">2026</span> فرن الريحان. جميع الحقوق محفوظة.
+        </p>
+      </div>
+    </footer>
+
+    <!-- شريط سلة سريع يظهر على شاشات الموبايل عند وجود أصناف -->
+    <div class="mobile-cart-bar" id="mobile-cart-bar" hidden>
+      <button
+        type="button"
+        class="mobile-cart-bar-btn"
+        id="mobile-open-cart-btn"
+      >
+        <span class="mobile-cart-summary">
+          <strong id="mobile-cart-count">0 أصناف</strong>
+          <span>عرض السلة وإتمام الطلب</span>
+        </span>
+        <span class="mobile-cart-total" id="mobile-cart-total">0 ج.م</span>
+      </button>
+    </div>
+
+    <!-- ==================== سلة المشتريات الجانبية (Cart Drawer) ==================== -->
+    <div class="drawer-backdrop" id="cart-backdrop" hidden></div>
+    <aside
+      class="cart-drawer"
+      id="cart-drawer"
+      role="dialog"
+      aria-modal="true"
+      aria-labelledby="cart-drawer-title"
+      hidden
+    >
+      <div class="drawer-header">
+        <div>
+          <h2 id="cart-drawer-title">سلة المشتريات</h2>
+          <span class="drawer-subtitle" id="drawer-item-count">0 أصناف</span>
+        </div>
+        <button
+          type="button"
+          class="icon-close-btn"
+          id="close-cart-btn"
+          aria-label="إغلاق السلة"
+        >
+          <svg
+            viewBox="0 0 24 24"
+            width="22"
+            height="22"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="2"
+          >
+            <path d="M18 6L6 18M6 6l12 12" stroke-linecap="round" />
+          </svg>
+        </button>
+      </div>
+
+      <!-- شريط التوصيل المجاني -->
+      <div class="delivery-progress-box" id="delivery-progress-box">
+        <p class="delivery-progress-text" id="delivery-progress-text"></p>
+        <div class="delivery-progress-track" aria-hidden="true">
+          <div class="delivery-progress-fill" id="delivery-progress-fill"></div>
+        </div>
+      </div>
+
+      <div class="drawer-body" id="cart-items-container">
+        <!-- يتم تعبئتها ديناميكياً عبر app.js -->
+      </div>
+
+      <div class="drawer-footer" id="cart-drawer-footer">
+        <div class="cart-totals">
+          <div class="total-row">
+            <span>المجموع الفرعي</span>
+            <span id="cart-subtotal">0.00 ج.م</span>
+          </div>
+          <div class="total-row">
+            <span>ضريبة القيمة المضافة (14%)</span>
+            <span id="cart-tax">0.00 ج.م</span>
+          </div>
+          <div class="total-row">
+            <span>رسوم التوصيل</span>
+            <span id="cart-delivery">45.00 ج.م</span>
+          </div>
+          <div class="total-row total-row-grand">
+            <span>الإجمالي النهائي</span>
+            <strong id="cart-grand-total">0.00 ج.م</strong>
+          </div>
+        </div>
+
+        <div class="drawer-actions">
+          <button
+            type="button"
+            class="btn btn-primary btn-block"
+            id="proceed-checkout-btn"
+          >
+            إتمام الطلب
+          </button>
+          <button type="button" class="btn-text-danger" id="clear-cart-btn">
+            تفريغ السلة
+          </button>
+        </div>
+      </div>
+    </aside>
+
+    <!-- ==================== مودال تخصيص البيتزا ==================== -->
+    <div class="modal-backdrop" id="pizza-modal-backdrop" hidden>
+      <div
+        class="modal-dialog modal-customize"
+        id="pizza-modal"
+        role="dialog"
+        aria-modal="true"
+        aria-labelledby="pizza-modal-title"
+      >
+        <button
+          type="button"
+          class="icon-close-btn modal-close-floating"
+          id="close-pizza-modal"
+          aria-label="إغلاق نافذة التخصيص"
+        >
+          <svg
+            viewBox="0 0 24 24"
+            width="22"
+            height="22"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="2"
+          >
+            <path d="M18 6L6 18M6 6l12 12" stroke-linecap="round" />
+          </svg>
+        </button>
+
+        <div class="customize-header">
+          <img src="" alt="" id="customize-pizza-img" class="customize-img" />
+          <div class="customize-intro">
+            <span class="customize-cat" id="customize-pizza-cat"
+              >بيتزا كلاسيكية</span
+            >
+            <h2 id="pizza-modal-title">اسم البيتزا</h2>
+            <p id="customize-pizza-desc">وصف المكونات</p>
+          </div>
+        </div>
+
+        <div class="customize-body">
+          <!-- اختيار الحجم -->
+          <fieldset class="option-group">
+            <legend class="option-legend">
+              <span>اختر الحجم</span>
+              <span class="option-required">مطلوب</span>
+            </legend>
+            <div class="option-pills" id="size-options"></div>
+          </fieldset>
+
+          <!-- اختيار نوع العجينة -->
+          <fieldset class="option-group">
+            <legend class="option-legend">
+              <span>نوع العجينة</span>
+              <span class="option-required">مطلوب</span>
+            </legend>
+            <div class="option-pills" id="crust-options"></div>
+          </fieldset>
+
+          <!-- الإضافات الاختيارية -->
+          <fieldset class="option-group">
+            <legend class="option-legend">
+              <span>إضافات اختيارية (Toppings)</span>
+              <span class="option-optional">اختياري</span>
+            </legend>
+            <div class="toppings-grid" id="toppings-options"></div>
+          </fieldset>
+
+          <!-- ملاحظات خاصة -->
+          <div class="option-group">
+            <label for="pizza-notes-input" class="option-legend">
+              <span>ملاحظات خاصة للمطبخ</span>
+              <span class="option-optional">اختياري</span>
+            </label>
+            <input
+              type="text"
+              id="pizza-notes-input"
+              class="form-input"
+              placeholder="مثال: تحمير إضافي، تقطيع 8 شرائح، بدون بصل..."
+              maxlength="120"
+            />
+          </div>
+        </div>
+
+        <div class="customize-footer">
+          <div class="qty-control" aria-label="التحكم في الكمية">
+            <button
+              type="button"
+              class="qty-btn"
+              id="customize-qty-minus"
+              aria-label="إنقاص الكمية"
+            >
+              −
+            </button>
+            <span class="qty-value" id="customize-qty-value">1</span>
+            <button
+              type="button"
+              class="qty-btn"
+              id="customize-qty-plus"
+              aria-label="زيادة الكمية"
+            >
+              +
+            </button>
+          </div>
+
+          <div class="customize-price-summary">
+            <span class="unit-price-hint" id="customize-unit-price"
+              >سعر القطعة: 220 ج.م</span
+            >
+            <button
+              type="button"
+              class="btn btn-primary"
+              id="add-customized-pizza-btn"
+            >
+              أضف إلى السلة — <span id="customize-total-price">220 ج.م</span>
+            </button>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- ==================== مودال إتمام الطلب وتأكيد الفاتورة ==================== -->
+    <div class="modal-backdrop" id="checkout-modal-backdrop" hidden>
+      <div
+        class="modal-dialog modal-checkout"
+        id="checkout-modal"
+        role="dialog"
+        aria-modal="true"
+        aria-labelledby="checkout-modal-title"
+      >
+        <div class="modal-top-bar">
+          <h2 id="checkout-modal-title">إتمام الطلب</h2>
+          <button
+            type="button"
+            class="icon-close-btn"
+            id="close-checkout-modal"
+            aria-label="إغلاق نافذة إتمام الطلب"
+          >
+            <svg
+              viewBox="0 0 24 24"
+              width="22"
+              height="22"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2"
+            >
+              <path d="M18 6L6 18M6 6l12 12" stroke-linecap="round" />
+            </svg>
+          </button>
+        </div>
+
+        <!-- عرض نموذج إتمام الطلب -->
+        <div id="checkout-form-view">
+          <div class="checkout-summary-strip" id="checkout-summary-strip">
+            <!-- ملخص سريع لعدد الأصناف والإجمالي -->
+          </div>
+
+          <form id="checkout-form" class="checkout-form" novalidate>
+            <div class="form-row">
+              <div class="form-field">
+                <label for="customer-name"
+                  >الاسم الكامل <span class="req">*</span></label
+                >
+                <input
+                  type="text"
+                  id="customer-name"
+                  class="form-input"
+                  placeholder="مثال: سارة محمود"
+                  required
+                />
+                <span class="field-error" id="error-customer-name"></span>
+              </div>
+
+              <div class="form-field">
+                <label for="customer-phone"
+                  >رقم الموبايل <span class="req">*</span></label
+                >
+                <input
+                  type="tel"
+                  id="customer-phone"
+                  class="form-input"
+                  placeholder="010XXXXXXXX"
+                  dir="ltr"
+                  required
+                />
+                <span class="field-error" id="error-customer-phone"></span>
+              </div>
+            </div>
+
+            <div class="form-row">
+              <div class="form-field">
+                <label for="customer-district"
+                  >المحافظة / المنطقة <span class="req">*</span></label
+                >
+                <select id="customer-district" class="form-input" required>
+                  <option value="">اختر المنطقة...</option>
+                  <option value="القاهرة — الزمالك والمهندسين">
+                    القاهرة — الزمالك والمهندسين
+                  </option>
+                  <option value="القاهرة — المعادي">القاهرة — المعادي</option>
+                  <option value="القاهرة — مدينة نصر ومصر الجديدة">
+                    القاهرة — مدينة نصر ومصر الجديدة
+                  </option>
+                  <option value="القاهرة — التجمع الخامس">
+                    القاهرة — التجمع الخامس
+                  </option>
+                  <option value="الجيزة — الشيخ زايد وأكتوبر">
+                    الجيزة — الشيخ زايد وأكتوبر
+                  </option>
+                  <option value="الإسكندرية — جليم وسموحة">
+                    الإسكندرية — جليم وسموحة
+                  </option>
+                </select>
+                <span class="field-error" id="error-customer-district"></span>
+              </div>
+
+              <div class="form-field">
+                <label for="customer-address"
+                  >العنوان التفصيلي <span class="req">*</span></label
+                >
+                <input
+                  type="text"
+                  id="customer-address"
+                  class="form-input"
+                  placeholder="اسم الشارع، رقم المبنى، الدور أو الشقة"
+                  required
+                />
+                <span class="field-error" id="error-customer-address"></span>
+              </div>
+            </div>
+
+            <div class="form-field">
+              <label for="order-notes">ملاحظات الطلب والتوصيل</label>
+              <textarea
+                id="order-notes"
+                class="form-input form-textarea"
+                rows="2"
+                placeholder="مثال: الاتصال عند الوصول، بدون جرس الباب..."
+              ></textarea>
+            </div>
+
+            <fieldset class="option-group">
+              <legend class="option-legend">
+                <span>طريقة الدفع</span>
+                <span class="option-required">مطلوب</span>
+              </legend>
+              <div class="payment-options">
+                <label class="payment-option">
+                  <input
+                    type="radio"
+                    name="paymentMethod"
+                    value="cash"
+                    checked
+                  />
+                  <span class="payment-card">
+                    <strong>الدفع عند الاستلام (كاش)</strong>
+                    <span>ادفع نقداً لمندوب التوصيل عند استلام الطلب</span>
+                  </span>
+                </label>
+
+                <label class="payment-option">
+                  <input type="radio" name="paymentMethod" value="card" />
+                  <span class="payment-card">
+                    <strong>بطاقة بنكية (فيزا / ميزة / ماستركارد)</strong>
+                    <span>جهاز دفع لاسلكي عند الباب أو دفع إلكتروني</span>
+                  </span>
+                </label>
+              </div>
+            </fieldset>
+
+            <div class="card-details-box" id="card-details-box" hidden>
+              <div class="form-row">
+                <div class="form-field">
+                  <label for="card-holder">اسم حامل البطاقة</label>
+                  <input
+                    type="text"
+                    id="card-holder"
+                    class="form-input"
+                    placeholder="الاسم كما يظهر على البطاقة"
+                  />
+                </div>
+                <div class="form-field">
+                  <label for="card-number">رقم البطاقة (تجريبي)</label>
+                  <input
+                    type="text"
+                    id="card-number"
+                    class="form-input"
+                    placeholder="4532 •••• •••• 8810"
+                    dir="ltr"
+                    maxlength="19"
+                  />
+                </div>
+              </div>
+            </div>
+
+            <div class="checkout-submit-row">
+              <button type="submit" class="btn btn-primary btn-lg btn-block">
+                تأكيد الطلب وإصدار الفاتورة
+              </button>
+            </div>
+          </form>
+        </div>
+
+        <!-- عرض تأكيد الطلب والفاتورة داخل الموقع -->
+        <div id="checkout-success-view" class="checkout-success" hidden>
+          <!-- يتم تعبئتها ديناميكياً عند تأكيد الطلب -->
+        </div>
+      </div>
+    </div>
+
+    <!-- حاوية التنبيهات السريعة (Toast) -->
+    <div
+      class="toast-container"
+      id="toast-container"
+      aria-live="polite"
+      aria-atomic="true"
+    ></div>
+
+    <script src="app.js"></script>
+  </body>
+</html>
